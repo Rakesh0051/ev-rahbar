@@ -1,7 +1,6 @@
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
 import { PillarCards } from "@/components/pillar-cards"
-import { FeaturedEVs } from "@/components/featured-evs"
 import { Stats } from "@/components/stats"
 import { Footer } from "@/components/footer"
 
@@ -13,7 +12,6 @@ export default function HomePage() {
         <Hero />
         <PillarCards />
         <Stats />
-        <FeaturedEVs />
       </main>
       <Footer />
     </div>
