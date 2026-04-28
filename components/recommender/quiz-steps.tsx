@@ -118,9 +118,9 @@ export function BudgetStep({ data, updateData, onNext, onPrev }: StepProps) {
 
   const formatCurrency = (value: number) => {
     if (value >= 100000) {
-      return `₹${(value / 100000).toFixed(1)}L`
+      return `Rs${(value / 100000).toFixed(1)}L`
     }
-    return `₹${(value / 1000).toFixed(0)}K`
+    return `Rs${(value / 1000).toFixed(0)}K`
   }
 
   return (
@@ -264,7 +264,7 @@ export function ChargingStep({ data, updateData, onNext, onPrev, isLast }: StepP
     {
       value: "public",
       label: "Public Stations Only",
-      description: "I&apos;ll rely on public charging",
+      description: "I will rely on public charging",
       icon: Zap,
     },
     {

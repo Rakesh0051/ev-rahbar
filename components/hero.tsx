@@ -18,7 +18,7 @@ export function Hero() {
   }
 
   return (
-    <section className="relative overflow-hidden px-4 py-20 sm:px-6 sm:py-32 lg:px-8">
+    <section className="relative overflow-hidden px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
       {/* Background gradient effects */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-0 h-[500px] w-[800px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl" />
@@ -69,29 +69,30 @@ export function Hero() {
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
           <span>Popular:</span>
           <button
-            onClick={() => router.push("/search?q=Tata Nexon EV")}
+            onClick={() => router.push("/search?q= Vlektra Velocity 180")}
             className="rounded-full border border-border px-3 py-1 transition-colors hover:border-primary hover:text-primary"
           >
-            Tata Nexon EV
+            Vlektra Velocity 180
+          </button>
+           <button
+            onClick={() => router.push("/search?q=JMEV EV3")}
+            className="rounded-full border border-border px-3 py-1 transition-colors hover:border-primary hover:text-primary"
+          >
+           JMEV EV3
           </button>
           <button
-            onClick={() => router.push("/search?q=MG ZS EV")}
+            onClick={() => router.push("/search?q=Jolta JE-100L")}
             className="rounded-full border border-border px-3 py-1 transition-colors hover:border-primary hover:text-primary"
           >
-            MG ZS EV
+           Jolta JE-100L
           </button>
           <button
-            onClick={() => router.push("/search?q=Ather 450X")}
+            onClick={() => router.push("/search?q=Deepal S07")}
             className="rounded-full border border-border px-3 py-1 transition-colors hover:border-primary hover:text-primary"
           >
-            Ather 450X
+           Deepal S07
           </button>
-          <button
-            onClick={() => router.push("/search?q=Ola S1 Pro")}
-            className="rounded-full border border-border px-3 py-1 transition-colors hover:border-primary hover:text-primary"
-          >
-            Ola S1 Pro
-          </button>
+
         </div>
       </div>
     </section>

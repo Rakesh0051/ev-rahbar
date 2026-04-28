@@ -10,11 +10,11 @@ import {
   QuizData,
 } from "./quiz-steps"
 import { QuizResults } from "./quiz-results"
-import { Car, IndianRupee, Route, Zap, CheckCircle2 } from "lucide-react"
+import { Car, Banknote, Route, Zap, CheckCircle2 } from "lucide-react"
 
 const steps = [
   { id: 1, name: "Vehicle Type", icon: Car },
-  { id: 2, name: "Budget", icon: IndianRupee },
+  { id: 2, name: "Budget", icon: Banknote },
   { id: 3, name: "Commute", icon: Route },
   { id: 4, name: "Charging", icon: Zap },
 ]
@@ -32,7 +32,6 @@ export function QuizWizard() {
   const updateQuizData = (updates: Partial<QuizData>) => {
     setQuizData((prev) => {
       const newData = { ...prev, ...updates }
-      // Adjust budget range when vehicle type changes
       if (updates.vehicleType === "2W") {
         newData.budgetRange = [75000, 200000]
       } else if (updates.vehicleType === "4W") {

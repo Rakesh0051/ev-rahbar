@@ -7,7 +7,6 @@ import { Progress } from "@/components/ui/progress"
 import {
   Battery,
   Gauge,
-  IndianRupee,
   Zap,
   Award,
   ArrowRight,
@@ -266,7 +265,7 @@ export function QuizResults({ quizData, onReset }: QuizResultsProps) {
               {/* Specs Grid */}
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
                 <div className="flex items-center gap-2">
-                  <IndianRupee className="h-4 w-4 text-muted-foreground" />
+                  <span className="h-4 w-4 text-muted-foreground">Rs</span>
                   <div>
                     <p className="text-xs text-muted-foreground">Price</p>
                     <p className="font-semibold">{formatPrice(ev.price)}</p>

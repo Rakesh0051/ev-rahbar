@@ -12,7 +12,6 @@ import {
   Fuel, 
   Zap, 
   Leaf,
-  IndianRupee,
   Car
 } from "lucide-react"
 
@@ -267,7 +266,7 @@ export function SavingsCalculator({
             {/* Payback Period */}
             <div className="text-center">
               <div className="mb-2 flex items-center justify-center gap-1">
-                <IndianRupee className="h-5 w-5 text-primary" />
+                <span className="h-5 w-5 text-primary">Rs</span>
                 <span className="text-sm font-medium text-muted-foreground">Payback Period</span>
               </div>
               <p className="text-3xl font-bold text-primary">

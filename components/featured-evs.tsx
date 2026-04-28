@@ -26,7 +26,7 @@ const featuredEVs = [
     range: "146 km",
     battery: "3.7 kWh",
     topSpeed: "90 km/h",
-    badge: "Editor&apos;s Choice",
+    badge: "Editor's Choice",
     category: "2-Wheeler",
   },
   {
